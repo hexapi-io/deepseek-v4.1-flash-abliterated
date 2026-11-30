@@ -1,3 +1,5 @@
+![DeepSeek V4.1 Flash Abliterated API cover](cover.jpg)
+
 # DeepSeek V4.1 Flash Abliterated API on HEX
 
 DeepSeek V4.1 Flash Abliterated API on HEX. OpenAI-compatible streaming, exact model ID, current token pricing, and OpenCode configuration.
